@@ -1,0 +1,360 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-07-09,CLI003,credito,1997.46,Pix recebido,transferencia
+2,2026-04-30,CLI005,debito,761.22,Cafeteria,alimentacao
+3,2026-08-19,CLI008,debito,367.44,Lojas Americanas,compra
+4,2026-03-26,CLI014,debito,197.52,Estacionamento,transporte
+5,2026-02-19,CLI014,debito,87.57,Academia,assinatura
+6,2026-05-26,CLI009,debito,245.45,Padaria,compra
+7,2026-07-29,CLI003,debito,523.52,Estacionamento,transporte
+8,2026-08-01,CLI001,credito,258.04,Dividendos,investimento
+9,2026-08-22,CLI003,credito,7504.86,Salário Mensal,salario
+10,2026-09-13,CLI007,debito,191.14,Condomínio,conta
+11,2026-05-16,CLI004,credito,3109.65,Adiantamento Quinzenal,salario
+12,2026-07-23,CLI003,credito,212.56,Resgate Fundo,investimento
+13,2026-07-28,CLI009,credito,1042.94,Rendimento CDB,investimento
+14,2026-01-29,CLI008,credito,102.72,Pix recebido,transferencia
+15,2026-02-08,CLI002,debito,775.29,Metrô,transporte
+16,2026-02-12,CLI010,debito,691.26,Cafeteria,alimentacao
+17,2026-10-30,CLI007,debito,86.15,Estacionamento,transporte
+18,2026-10-02,CLI007,credito,5586.17,Adiantamento Quinzenal,salario
+19,2026-05-22,CLI010,debito,599.65,Estacionamento,transporte
+20,2026-06-24,CLI002,debito,474.3,Spotify,assinatura
+21,2026-02-01,CLI014,credito,1158.71,Dividendos,investimento
+22,2026-10-06,CLI001,credito,350.89,Resgate Fundo,investimento
+23,2026-05-08,CLI001,debito,108.56,Transferência TED,transferencia
+24,2026-04-02,CLI010,credito,1177.14,Resgate Fundo,investimento
+25,2026-07-04,CLI005,debito,801.94,Ifood,alimentacao
+26,2026-02-06,CLI006,credito,2208.33,Dividendos,investimento
+27,2026-01-10,CLI004,credito,1841.36,Rendimento CDB,investimento
+28,2026-06-02,CLI005,debito,332.74,Pix enviado amigo,transferencia
+29,2026-10-12,CLI008,debito,280.2,Netflix,assinatura
+30,2026-03-02,CLI013,debito,586.93,Spotify,assinatura
+31,2026-06-11,CLI005,credito,5124.47,Adiantamento Quinzenal,salario
+32,2026-02-15,CLI010,credito,804.24,Pix recebido,transferencia
+33,2026-07-24,CLI002,credito,1348.73,Rendimento CDB,investimento
+34,2026-05-15,CLI001,debito,406.2,Cafeteria,alimentacao
+35,2026-04-29,CLI014,debito,516.21,Pagamento Fornecedor,transferencia
+36,2026-08-30,CLI006,credito,2458.4,Rendimento CDB,investimento
+37,2026-08-16,CLI010,debito,490.92,Pix enviado amigo,transferencia
+38,2026-06-29,CLI008,debito,112.43,Ifood,alimentacao
+39,2026-10-20,CLI014,credito,1792.39,Resgate Fundo,investimento
+40,2026-03-30,CLI009,credito,3821.86,Adiantamento Quinzenal,salario
+41,2026-08-22,CLI009,debito,12000.0,Transferência alta Score B,transferencia
+42,2026-04-29,CLI007,credito,1463.4,Dividendos,investimento
+43,2026-11-26,CLI007,credito,686.94,Reembolso despesas,transferencia
+44,2026-06-23,CLI013,debito,752.97,Internet Fibra,conta
+45,2026-05-29,CLI004,credito,8105.56,Adiantamento Quinzenal,salario
+46,2026-06-11,CLI014,debito,251.47,Estacionamento,transporte
+47,2026-08-12,CLI007,debito,540.94,Internet Fibra,conta
+48,2026-07-19,CLI008,debito,769.91,Internet Fibra,conta
+49,2026-05-14,CLI002,debito,530.53,Netflix,assinatura
+50,2026-01-25,CLI006,debito,465.75,Estacionamento,transporte
+51,2026-09-04,CLI006,debito,745.08,Conta de Luz,conta
+52,2026-08-07,CLI012,credito,238.1,Resgate Fundo,investimento
+53,2026-02-09,CLI005,debito,451.31,Conta de Luz,conta
+54,2026-07-16,CLI003,debito,475.04,Supermercado,compra
+55,2026-05-23,CLI013,debito,749.71,Academia,assinatura
+56,2026-09-27,CLI003,debito,37.7,Cafeteria,alimentacao
+57,2026-09-13,CLI004,debito,714.95,Spotify,assinatura
+58,2026-04-22,CLI009,credito,5279.62,Salário Mensal,salario
+59,2026-05-02,CLI009,debito,18.43,Farmácia,compra
+60,2026-06-03,CLI003,debito,440.32,Conta de Água,conta
+61,2026-03-14,CLI008,debito,286.47,Netflix,assinatura
+62,2026-01-01,CLI014,debito,239.23,Estacionamento,transporte
+63,2026-02-07,CLI009,debito,595.78,Pagamento Fornecedor,transferencia
+64,2026-07-31,CLI014,credito,1697.9,Reembolso despesas,transferencia
+65,2026-03-28,CLI008,credito,6634.56,Adiantamento Quinzenal,salario
+66,2026-11-15,CLI010,debito,109.84,Cafeteria,alimentacao
+67,2026-02-24,CLI002,debito,695.66,Amazon Prime,assinatura
+68,2026-07-19,CLI005,debito,604.11,Farmácia,compra
+69,2026-07-27,CLI005,debito,350.31,Netflix,assinatura
+70,2026-04-07,CLI009,debito,533.82,Ifood,alimentacao
+71,2026-05-07,CLI011,debito,68.62,Academia,assinatura
+72,2026-05-20,CLI004,debito,741.68,Uber,transporte
+73,2026-07-31,CLI004,debito,538.82,Internet Fibra,conta
+74,2026-09-11,CLI001,debito,298.1,Padaria,compra
+75,2026-04-07,CLI001,debito,185.14,Estacionamento,transporte
+76,2026-11-24,CLI002,debito,694.17,Estacionamento,transporte
+77,2026-09-09,CLI007,debito,0.0,Valor igual a zero,compra
+78,2026-10-14,CLI001,debito,224.69,Uber,transporte
+79,2026-07-16,CLI006,debito,114.82,Uber,transporte
+80,2026-08-13,CLI002,credito,3521.47,Salário Mensal,salario
+81,2026-06-13,CLI009,debito,264.73,Transferência TED,transferencia
+82,2026-02-25,CLI010,credito,1368.89,Reembolso despesas,transferencia
+83,2026-05-04,CLI009,debito,769.44,Cafeteria,alimentacao
+84,2026-04-08,CLI010,credito,3976.65,Salário Mensal,salario
+85,2026-03-30,CLI007,credito,1073.69,Reembolso despesas,transferencia
+86,2026-01-22,CLI014,credito,3491.29,Adiantamento Quinzenal,salario
+87,2026-10-04,CLI002,debito,473.05,Internet Fibra,conta
+88,2026-03-03,CLI004,debito,123.95,Pix enviado amigo,transferencia
+89,2026-07-13,CLI001,credito,2279.12,Reembolso despesas,transferencia
+90,2026-08-23,CLI003,debito,178.99,Ifood,alimentacao
+91,2026-10-06,CLI004,credito,1139.58,Dividendos,investimento
+92,2026-09-16,CLI006,debito,249.66,Padaria,compra
+93,2026-03-20,CLI001,credito,4725.13,Salário Mensal,salario
+94,2026-01-27,CLI012,debito,28.77,Lojas Americanas,compra
+95,2026-04-03,CLI009,debito,582.82,Lojas Americanas,compra
+96,2026-07-21,CLI001,debito,296.68,Ifood,alimentacao
+97,2026-04-10,CLI001,debito,281.27,Supermercado,compra
+98,2026-09-07,CLI014,debito,607.26,Conta de Luz,conta
+99,2026-10-26,CLI008,debito,479.94,Combustível,transporte
+100,2026-09-25,CLI008,debito,89.39,Uber,transporte
+101,2026-08-30,CLI008,credito,8344.24,Adiantamento Quinzenal,salario
+102,2026-09-29,CLI011,credito,4269.61,Salário Mensal,salario
+103,2026-02-18,CLI002,debito,359.64,Combustível,transporte
+104,2026-08-16,CLI005,debito,612.61,Spotify,assinatura
+105,2026-05-23,CLI007,debito,206.76,Academia,assinatura
+106,2026-04-11,CLI010,debito,804.55,Cafeteria,alimentacao
+107,2026-04-07,CLI004,debito,354.41,Transferência TED,transferencia
+108,2026-08-13,CLI011,credito,1209.83,Resgate Fundo,investimento
+109,2026-03-04,CLI013,credito,423.58,Reembolso despesas,transferencia
+110,2026-06-10,CLI001,debito,642.68,Padaria,compra
+111,2026-04-07,CLI013,debito,51.24,Ifood,alimentacao
+112,2026-09-09,CLI003,debito,330.43,Supermercado,compra
+113,2026-09-20,CLI008,debito,531.14,Netflix,assinatura
+114,2026-02-04,CLI001,credito,8480.96,Salário Mensal,salario
+115,2026-08-01,CLI008,credito,2245.0,Reembolso despesas,transferencia
+116,2026-09-11,CLI014,debito,475.58,Transferência TED,transferencia
+117,2026-03-30,CLI004,credito,7514.01,Adiantamento Quinzenal,salario
+118,2026-01-30,CLI011,debito,744.75,Farmácia,compra
+119,2026-03-11,CLI013,credito,2342.51,Pix recebido,transferencia
+120,2026-10-21,CLI008,debito,183.25,Ifood,alimentacao
+121,2026-08-07,CLI006,debito,648.22,Transferência TED,transferencia
+122,2026-10-26,CLI002,credito,6448.61,Salário Mensal,salario
+123,2026-10-11,CLI008,debito,694.75,Conta de Luz,conta
+124,2026-01-26,CLI014,debito,529.42,Pix enviado amigo,transferencia
+125,2026-04-05,CLI005,debito,79.15,Restaurante,alimentacao
+126,2026-04-21,CLI008,debito,741.74,Lojas Americanas,compra
+127,2026-11-07,CLI008,debito,104.03,Internet Fibra,conta
+128,2026-05-26,CLI008,debito,727.87,Amazon Prime,assinatura
+129,2026-05-03,CLI009,debito,501.5,Pix enviado amigo,transferencia
+130,2026-07-18,CLI008,credito,5135.21,Adiantamento Quinzenal,salario
+131,2026-01-07,CLI006,credito,3650.9,Adiantamento Quinzenal,salario
+132,2026-11-03,CLI010,debito,274.27,Supermercado,compra
+133,2026-03-31,CLI002,debito,46.66,Amazon Prime,assinatura
+134,2026-07-12,CLI002,debito,-50.0,Valor negativo,transporte
+135,2026-08-09,CLI013,debito,136.5,Spotify,assinatura
+136,2026-10-06,CLI006,credito,5743.64,Adiantamento Quinzenal,salario
+137,2026-07-11,CLI002,debito,644.29,Restaurante,alimentacao
+138,2026-05-07,CLI007,debito,834.3,Conta de Luz,conta
+139,2026-03-31,CLI007,debito,128.18,Pagamento Fornecedor,transferencia
+140,2026-08-29,CLI003,debito,65.48,Condomínio,conta
+141,2026-01-21,CLI010,credito,7301.47,Salário Mensal,salario
+142,2026-11-16,CLI008,credito,7763.59,Adiantamento Quinzenal,salario
+143,2026-02-25,CLI004,debito,505.21,Restaurante,alimentacao
+144,2026-09-17,CLI014,credito,2100.87,Resgate Fundo,investimento
+145,2026-11-27,CLI010,debito,327.52,Amazon Prime,assinatura
+146,2026-09-17,CLI010,debito,80.32,Shopping,compra
+147,2026-05-10,CLI008,debito,96.68,Pagamento Fornecedor,transferencia
+148,2026-09-08,CLI002,debito,675.48,Ifood,alimentacao
+149,2026-02-11,CLI012,debito,385.74,Farmácia,compra
+150,2026-08-29,CLI012,debito,137.8,Pagamento Fornecedor,transferencia
+151,2026-06-17,CLI004,debito,163.03,Farmácia,compra
+152,2026-02-15,CLI002,debito,333.7,Spotify,assinatura
+153,2026-02-01,CLI003,debito,576.99,Pagamento Fornecedor,transferencia
+154,2026-03-03,CLI014,debito,822.88,Restaurante,alimentacao
+155,2026-05-22,CLI008,debito,742.35,Padaria,compra
+156,2026-10-23,CLI010,debito,413.75,Padaria,compra
+157,2026-04-27,CLI009,credito,765.35,Rendimento CDB,investimento
+158,2026-09-16,CLI013,debito,450.53,Pagamento Fornecedor,transferencia
+159,2026-07-09,CLI010,debito,835.92,Pagamento Fornecedor,transferencia
+160,2026-09-08,CLI005,debito,680.69,Supermercado,compra
+161,2026-01-27,CLI011,debito,738.87,Internet Fibra,conta
+162,2026-06-02,CLI001,debito,46.09,Academia,assinatura
+163,2026-04-11,CLI014,debito,768.77,Estacionamento,transporte
+164,2026-04-20,CLI013,credito,1651.95,Resgate Fundo,investimento
+165,2026-10-27,CLI002,credito,1327.95,Resgate Fundo,investimento
+166,2026-02-14,CLI010,debito,721.37,Pix enviado amigo,transferencia
+167,2026-08-19,CLI009,credito,3849.64,Adiantamento Quinzenal,salario
+168,2026-02-06,CLI008,debito,315.07,Combustível,transporte
+169,2026-11-13,CLI006,credito,2342.55,Pix recebido,transferencia
+170,2026-04-15,CLI006,debito,830.36,Lojas Americanas,compra
+171,2026-05-02,CLI007,debito,742.87,Shopping,compra
+172,2026-02-28,CLI001,credito,1697.21,Pix recebido,transferencia
+173,2026-04-06,CLI008,debito,727.91,Cafeteria,alimentacao
+174,2026-01-03,CLI007,credito,2417.44,Pix recebido,transferencia
+175,2026-08-26,CLI005,debito,790.67,Condomínio,conta
+176,2026-08-21,CLI012,debito,619.12,Shopping,compra
+177,2026-11-11,CLI010,debito,776.65,Combustível,transporte
+178,2026-07-19,CLI003,debito,235.63,Condomínio,conta
+179,2026-05-21,CLI011,debito,455.89,Restaurante,alimentacao
+180,2026-01-30,CLI011,debito,785.25,Cafeteria,alimentacao
+181,2026-02-05,CLI013,debito,450.03,Netflix,assinatura
+182,2026-10-10,CLI013,credito,3049.51,Salário Mensal,salario
+183,2026-05-29,CLI010,debito,762.19,Academia,assinatura
+184,2026-06-06,CLI014,credito,429.74,Dividendos,investimento
+185,2026-07-28,CLI004,debito,656.01,Padaria,compra
+186,2026-04-15,CLI009,debito,663.18,Internet Fibra,conta
+187,2026-01-27,CLI014,debito,620.86,Farmácia,compra
+188,2026-11-11,CLI014,debito,573.68,Pagamento Fornecedor,transferencia
+189,2026-01-08,CLI002,debito,780.41,Transferência TED,transferencia
+190,2026-09-06,CLI007,debito,415.41,Uber,transporte
+191,2026-01-11,CLI002,debito,788.43,Ifood,alimentacao
+192,2026-09-26,CLI003,debito,395.9,Transferência TED,transferencia
+193,2026-04-03,CLI012,debito,274.67,Uber,transporte
+194,2026-03-16,CLI002,debito,578.72,Conta de Luz,conta
+195,2026-11-21,CLI011,debito,84.25,Spotify,assinatura
+196,2026-03-05,CLI005,debito,541.4,Conta de Luz,conta
+197,2026-03-18,CLI009,credito,2358.35,Rendimento CDB,investimento
+198,2026-02-20,CLI001,debito,abc,Erro de digitação valor,compra
+199,2026-04-07,CLI003,credito,2175.79,Pix recebido,transferencia
+200,2026-07-02,CLI014,credito,2411.83,Dividendos,investimento
+201,2026-01-07,CLI011,debito,206.64,Academia,assinatura
+202,2026-04-23,CLI009,debito,461.57,Farmácia,compra
+203,2026-05-31,CLI014,debito,218.67,Estacionamento,transporte
+204,2026-11-05,CLI006,debito,90.39,Estacionamento,transporte
+205,2026-08-08,CLI008,debito,831.75,Combustível,transporte
+206,2026-09-12,CLI014,debito,768.02,Ifood,alimentacao
+207,2026-05-09,CLI010,debito,515.98,Internet Fibra,conta
+208,2026-07-26,CLI013,credito,2263.82,Reembolso despesas,transferencia
+209,2026-10-26,CLI005,debito,632.72,Combustível,transporte
+210,2026-01-22,CLI010,credito,1497.1,Pix recebido,transferencia
+211,2026-07-11,CLI004,debito,702.04,Amazon Prime,assinatura
+212,2026-09-09,CLI012,credito,457.05,Dividendos,investimento
+213,2026-11-10,CLI001,credito,6113.05,Adiantamento Quinzenal,salario
+214,2026-03-23,CLI001,debito,124.45,Internet Fibra,conta
+215,2026-01-30,CLI011,debito,349.37,Conta de Luz,conta
+216,2026-08-03,CLI001,debito,592.24,Ifood,alimentacao
+217,2026-09-13,CLI007,debito,564.04,Amazon Prime,assinatura
+218,2026-04-13,CLI006,debito,665.49,Spotify,assinatura
+219,2026-06-27,CLI001,debito,252.76,Lojas Americanas,compra
+220,2026-01-23,CLI002,debito,220.43,Combustível,transporte
+221,2026-09-19,CLI002,debito,15.16,Transferência TED,transferencia
+222,2026-02-23,CLI013,debito,197.45,Supermercado,compra
+223,2026-06-13,CLI005,credito,2312.42,Pix recebido,transferencia
+224,2026-01-31,CLI005,debito,676.19,Pagamento Fornecedor,transferencia
+225,2026-11-26,CLI012,credito,2058.41,Pix recebido,transferencia
+226,2026-11-16,CLI006,debito,633.76,Combustível,transporte
+227,2026-06-18,CLI005,invalido,300.0,Tipo de transação inexistente,outros
+228,2026-03-14,CLI008,debito,430.35,Pagamento Fornecedor,transferencia
+229,2026-02-15,CLI012,debito,480.76,Transferência TED,transferencia
+230,2026-03-21,CLI011,debito,352.14,Condomínio,conta
+231,2026-06-23,CLI003,debito,534.19,Supermercado,compra
+232,2026-11-17,CLI011,credito,2112.73,Resgate Fundo,investimento
+233,2026-10-13,CLI011,debito,425.58,Pagamento Fornecedor,transferencia
+234,2026-02-27,CLI007,debito,834.19,Condomínio,conta
+235,2026-06-19,CLI008,credito,5280.12,Salário Mensal,salario
+236,2026-04-12,CLI013,debito,24.95,Amazon Prime,assinatura
+237,2026-01-20,CLI007,credito,1004.94,Resgate Fundo,investimento
+238,2026-09-30,CLI007,debito,395.49,Ifood,alimentacao
+239,2026-01-11,CLI006,debito,597.32,Conta de Água,conta
+240,2026-02-12,CLI001,debito,333.3,Restaurante,alimentacao
+241,2026-06-21,CLI009,debito,367.88,Transferência TED,transferencia
+242,2026-11-17,CLI014,debito,566.63,Shopping,compra
+243,2026-11-06,CLI012,debito,119.82,Netflix,assinatura
+244,2026-06-05,CLI009,credito,1076.58,Rendimento CDB,investimento
+245,2026-06-06,CLI005,debito,136.04,Conta de Água,conta
+246,2026-09-06,CLI001,credito,2035.82,Dividendos,investimento
+247,2026-10-12,CLI012,credito,8389.31,Adiantamento Quinzenal,salario
+248,2026-03-05,CLI006,debito,744.36,Condomínio,conta
+249,2026-10-04,CLI003,credito,1909.38,Reembolso despesas,transferencia
+250,2026-04-27,CLI014,debito,842.52,Supermercado,compra
+251,2026-11-02,CLI012,credito,22000.0,Premiação corporativa,salario
+252,2026-10-28,CLI013,credito,2132.22,Reembolso despesas,transferencia
+253,2026-06-25,CLI004,debito,244.44,Internet Fibra,conta
+254,2026-05-22,CLI006,credito,3555.94,Salário Mensal,salario
+255,2026-10-11,CLI001,debito,218.86,Transferência TED,transferencia
+256,2026-09-18,CLI002,debito,537.49,Internet Fibra,conta
+257,2026-04-11,CLI010,debito,616.42,Cafeteria,alimentacao
+258,2026-11-18,CLI013,debito,290.98,Combustível,transporte
+259,2026-03-14,CLI002,debito,526.43,Spotify,assinatura
+260,2026-10-21,CLI014,debito,777.39,Conta de Água,conta
+261,2026-07-22,CLI005,debito,681.94,Conta de Água,conta
+262,2026-04-14,CLI014,debito,173.1,Shopping,compra
+263,2026-08-21,CLI008,credito,828.89,Resgate Fundo,investimento
+264,2026-01-25,CLI004,credito,1288.94,Pix recebido,transferencia
+265,2026-03-18,CLI010,credito,2099.73,Rendimento CDB,investimento
+266,2026-04-04,CLI013,credito,1911.94,Dividendos,investimento
+267,2026-09-03,CLI006,debito,250.02,Farmácia,compra
+268,2026-03-20,CLI003,credito,1839.36,Pix recebido,transferencia
+269,2026-05-15,CLI011,credito,836.67,Reembolso despesas,transferencia
+270,2026-07-17,CLI008,debito,778.84,Restaurante,alimentacao
+271,2026-07-11,CLI006,debito,458.47,Netflix,assinatura
+272,2026-08-01,CLI011,credito,2224.79,Rendimento CDB,investimento
+273,2026-10-03,CLI004,debito,209.22,Estacionamento,transporte
+274,2026-02-08,CLI008,debito,442.6,Spotify,assinatura
+275,2026-03-26,CLI012,credito,1948.05,Dividendos,investimento
+276,2026-05-09,CLI008,debito,542.6,Padaria,compra
+277,2026-01-18,CLI004,debito,139.01,Academia,assinatura
+278,2026-03-10,CLI012,credito,1842.8,Reembolso despesas,transferencia
+279,2026-07-26,CLI003,debito,398.06,Restaurante,alimentacao
+280,2026-09-09,CLI001,credito,5038.37,Salário Mensal,salario
+281,2026-02-08,CLI007,credito,2497.2,Rendimento CDB,investimento
+282,2026-04-25,CLI013,debito,508.76,Pix enviado amigo,transferencia
+283,2026-01-09,CLI014,credito,200.71,Dividendos,investimento
+284,2026-04-06,CLI011,debito,840.86,Uber,transporte
+285,2026-01-23,CLI011,credito,911.29,Pix recebido,transferencia
+286,2026-06-29,CLI013,credito,7005.45,Adiantamento Quinzenal,salario
+287,2026-11-21,CLI001,debito,21.78,Academia,assinatura
+288,2026-09-19,CLI007,debito,418.1,Cafeteria,alimentacao
+289,15-04-2026,CLI004,debito,120.0,Data formato BR incorreto,alimentacao
+290,2026-08-29,CLI014,credito,2089.19,Rendimento CDB,investimento
+291,2026-08-20,CLI012,debito,234.08,Cafeteria,alimentacao
+292,2026-05-13,CLI003,debito,455.37,Netflix,assinatura
+293,2026-03-24,CLI014,debito,498.54,Internet Fibra,conta
+294,2026-03-21,CLI012,debito,234.49,Shopping,compra
+295,2026-09-21,CLI011,debito,50.7,Conta de Água,conta
+296,2026-09-18,CLI013,credito,8382.43,Adiantamento Quinzenal,salario
+297,2026-09-01,CLI001,debito,293.97,Amazon Prime,assinatura
+298,2026-04-04,CLI010,debito,716.33,Uber,transporte
+299,2026-09-11,CLI004,debito,145.28,Metrô,transporte
+300,2026-01-25,CLI001,credito,3485.42,Salário Mensal,salario
+301,2026-11-05,CLI010,credito,8282.09,Salário Mensal,salario
+302,2026-08-01,CLI005,credito,7422.89,Salário Mensal,salario
+303,2026-06-04,CLI003,credito,885.58,Rendimento CDB,investimento
+304,2026-01-22,CLI010,debito,79.89,Supermercado,compra
+305,2026-06-11,CLI005,debito,277.44,Amazon Prime,assinatura
+306,2026-02-16,CLI013,debito,715.29,Spotify,assinatura
+307,2026-06-03,CLI005,debito,379.31,Farmácia,compra
+308,2026-07-20,CLI011,credito,2449.31,Dividendos,investimento
+309,2026-09-25,CLI002,debito,305.08,Pagamento Fornecedor,transferencia
+310,2026-11-08,CLI006,debito,773.9,Ifood,alimentacao
+311,2026-06-19,CLI010,debito,640.92,Internet Fibra,conta
+312,2026-07-28,CLI010,credito,952.12,Pix recebido,transferencia
+313,2026-04-30,CLI012,debito,797.73,Conta de Água,conta
+314,2026-04-30,CLI008,debito,113.29,Internet Fibra,conta
+315,2026-01-07,CLI014,debito,33.27,Ifood,alimentacao
+316,2026-08-05,CLI009,debito,254.62,Metrô,transporte
+317,2026-10-07,CLI004,debito,367.94,Academia,assinatura
+318,2026-04-09,CLI007,debito,135.72,Restaurante,alimentacao
+319,2026-10-18,CLI004,credito,3931.45,Salário Mensal,salario
+320,2026-01-13,CLI009,debito,564.37,Transferência TED,transferencia
+321,2026-07-18,CLI009,debito,630.5,Uber,transporte
+322,2026-01-28,CLI010,debito,263.42,Ifood,alimentacao
+323,2026-09-08,CLI011,debito,269.82,Internet Fibra,conta
+324,2026-09-08,CLI001,debito,120.64,Padaria,compra
+325,2026-10-10,CLI010,debito,215.53,Internet Fibra,conta
+326,2026-10-02,CLI007,credito,817.66,Dividendos,investimento
+327,2026-07-03,CLI008,debito,779.95,Combustível,transporte
+328,2026-11-10,CLI010,debito,119.07,Restaurante,alimentacao
+329,2026-03-04,CLI011,debito,727.25,Metrô,transporte
+330,2026-05-09,CLI009,debito,776.22,Farmácia,compra
+331,2026-06-30,CLI002,debito,484.33,Cafeteria,alimentacao
+332,2026-10-28,CLI004,debito,179.08,Spotify,assinatura
+333,2026-11-20,CLI003,credito,178.71,Reembolso despesas,transferencia
+334,2026-09-28,CLI004,debito,403.55,Ifood,alimentacao
+335,2026-11-06,CLI008,debito,532.41,Lojas Americanas,compra
+336,2026-06-21,CLI009,credito,713.73,Resgate Fundo,investimento
+337,2026-11-05,CLI011,debito,188.31,Conta de Luz,conta
+338,2026-11-03,CLI006,debito,21.4,Estacionamento,transporte
+339,2026-03-13,CLI003,credito,1643.65,Pix recebido,transferencia
+340,2026-11-21,CLI002,credito,1686.51,Pix recebido,transferencia
+341,2026-04-29,CLI014,debito,600.15,Cafeteria,alimentacao
+342,2026-07-15,CLI001,debito,529.3,Cafeteria,alimentacao
+343,2026-04-08,CLI005,debito,357.69,Transferência TED,transferencia
+344,2026-05-15,CLI003,credito,15500.0,Venda de Veículo,investimento
+345,2026-03-31,CLI011,debito,190.67,Conta de Água,conta
+346,2026-11-04,CLI012,debito,734.74,Restaurante,alimentacao
+347,2026-04-13,CLI011,credito,7196.45,Salário Mensal,salario
+348,2026-03-21,CLI001,debito,549.09,Condomínio,conta
+349,2026-11-09,CLI007,credito,4028.99,Salário Mensal,salario
+350,2026-11-05,CLI004,debito,767.35,Restaurante,alimentacao
+351,2026-04-04,CLI012,debito,725.44,Academia,assinatura
+352,2026-07-17,CLI014,debito,458.33,Netflix,assinatura
+353,2026-01-14,CLI006,debito,619.69,Spotify,assinatura
+354,2026-11-26,CLI005,debito,822.28,Farmácia,compra
+355,2026-07-11,CLI010,debito,733.56,Cafeteria,alimentacao
+356,2026-10-28,CLI001,credito,1453.57,Dividendos,investimento
+357,2026-01-30,CLI008,debito,74.38,Combustível,transporte
+358,2026-03-15,,credito,450.0,Sem ID de cliente,transferencia
+359,2026-05-12,CLI003,debito,693.99,Pagamento Fornecedor,transferencia

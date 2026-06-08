@@ -1,0 +1,190 @@
+{
+    "metricas_financeiras": {
+        "resumo_mensal": {
+            "2026-01": {
+                "total_credito": 27193.58,
+                "total_debito": 9545.72,
+                "balanco_liquido": 17647.86,
+                "total_transacoes_processadas": 34
+            },
+            "2026-02": {
+                "total_credito": 18215.54,
+                "total_debito": 9948.21,
+                "balanco_liquido": 8267.33,
+                "total_transacoes_processadas": 27
+            },
+            "2026-03": {
+                "total_credito": 38267.28,
+                "total_debito": 7690.48,
+                "balanco_liquido": 30576.8,
+                "total_transacoes_processadas": 32
+            },
+            "2026-04": {
+                "total_credito": 25598.29,
+                "total_debito": 15736.48,
+                "balanco_liquido": 9861.81,
+                "total_transacoes_processadas": 40
+            },
+            "2026-05": {
+                "total_credito": 31107.82,
+                "total_debito": 12511.51,
+                "balanco_liquido": 18596.31,
+                "total_transacoes_processadas": 30
+            },
+            "2026-06": {
+                "total_credito": 22828.09,
+                "total_debito": 6798.07,
+                "balanco_liquido": 16030.02,
+                "total_transacoes_processadas": 27
+            },
+            "2026-07": {
+                "total_credito": 21791.0,
+                "total_debito": 12997.99,
+                "balanco_liquido": 8793.01,
+                "total_transacoes_processadas": 34
+            },
+            "2026-08": {
+                "total_credito": 42195.34,
+                "total_debito": 18501.38,
+                "balanco_liquido": 23693.96,
+                "total_transacoes_processadas": 29
+            },
+            "2026-09": {
+                "total_credito": 22284.15,
+                "total_debito": 11506.12,
+                "balanco_liquido": 10778.03,
+                "total_transacoes_processadas": 37
+            },
+            "2026-10": {
+                "total_credito": 44072.33,
+                "total_debito": 5862.1,
+                "balanco_liquido": 38210.23,
+                "total_transacoes_processadas": 30
+            },
+            "2026-11": {
+                "total_credito": 57253.57,
+                "total_debito": 8627.23,
+                "balanco_liquido": 48626.34,
+                "total_transacoes_processadas": 33
+            }
+        },
+        "alertas_suspeitos": [
+            {
+                "id": 41,
+                "data": "2026-08-22",
+                "cliente_id": "CLI009",
+                "tipo": "debito",
+                "valor": 12000.0,
+                "categoria": "transferencia"
+            },
+            {
+                "id": 251,
+                "data": "2026-11-02",
+                "cliente_id": "CLI012",
+                "tipo": "credito",
+                "valor": 22000.0,
+                "categoria": "salario"
+            },
+            {
+                "id": 344,
+                "data": "2026-05-15",
+                "cliente_id": "CLI003",
+                "tipo": "credito",
+                "valor": 15500.0,
+                "categoria": "investimento"
+            }
+        ]
+    },
+    "auditoria_erros": [
+        {
+            "linha_csv": 78,
+            "dados_originais": {
+                "id": "77",
+                "data": "2026-09-09",
+                "cliente_id": "CLI007",
+                "tipo": "debito",
+                "valor": "0.0",
+                "descricao": "Valor igual a zero",
+                "categoria": "compra"
+            },
+            "motivos": [
+                "Valor deve ser maior que zero: 0.0"
+            ]
+        },
+        {
+            "linha_csv": 135,
+            "dados_originais": {
+                "id": "134",
+                "data": "2026-07-12",
+                "cliente_id": "CLI002",
+                "tipo": "debito",
+                "valor": "-50.0",
+                "descricao": "Valor negativo",
+                "categoria": "transporte"
+            },
+            "motivos": [
+                "Valor deve ser maior que zero: -50.0"
+            ]
+        },
+        {
+            "linha_csv": 199,
+            "dados_originais": {
+                "id": "198",
+                "data": "2026-02-20",
+                "cliente_id": "CLI001",
+                "tipo": "debito",
+                "valor": "abc",
+                "descricao": "Erro de digitação valor",
+                "categoria": "compra"
+            },
+            "motivos": [
+                "Valor não numérico: 'abc'"
+            ]
+        },
+        {
+            "linha_csv": 228,
+            "dados_originais": {
+                "id": "227",
+                "data": "2026-06-18",
+                "cliente_id": "CLI005",
+                "tipo": "invalido",
+                "valor": "300.0",
+                "descricao": "Tipo de transação inexistente",
+                "categoria": "outros"
+            },
+            "motivos": [
+                "Tipo inválido: 'invalido' (esperado: credito ou debito)"
+            ]
+        },
+        {
+            "linha_csv": 290,
+            "dados_originais": {
+                "id": "289",
+                "data": "15-04-2026",
+                "cliente_id": "CLI004",
+                "tipo": "debito",
+                "valor": "120.0",
+                "descricao": "Data formato BR incorreto",
+                "categoria": "alimentacao"
+            },
+            "motivos": [
+                "Data inválida ou fora do formato AAAA-MM-DD: '15-04-2026'"
+            ]
+        },
+        {
+            "linha_csv": 359,
+            "dados_originais": {
+                "id": "358",
+                "data": "2026-03-15",
+                "cliente_id": "",
+                "tipo": "credito",
+                "valor": "450.0",
+                "descricao": "Sem ID de cliente",
+                "categoria": "transferencia"
+            },
+            "motivos": [
+                "cliente_id não pode ser vazio"
+            ]
+        }
+    ]
+}
